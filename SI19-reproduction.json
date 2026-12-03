@@ -1,0 +1,15 @@
+{
+  "independent_checks": "PASS",
+  "mode": "offline deterministic fixture; not AI inference",
+  "python": "3.13.5",
+  "scores_out_of_40": {
+    "A": 32,
+    "B": 32,
+    "C": 40,
+    "D": 40
+  },
+  "synthetic_search_difference": {
+    "replication_result": 0.755,
+    "result": 0.75
+  }
+}
